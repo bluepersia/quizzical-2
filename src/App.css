@@ -1,0 +1,73 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --dark-blue: rgba(41, 50, 100, 1);
+}
+
+body {
+  font-family: "Karla", sans-serif;
+  color: var(--dark-blue);
+}
+
+p {
+  line-height: 1.5;
+}
+
+#root {
+  height: 100vh;
+}
+.main {
+  background-color: rgba(245, 247, 251, 1);
+  min-height: 100%;
+}
+
+.main.intro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro {
+  text-align: center;
+  font-size: 1rem;
+}
+
+.intro__title {
+  font-size: 2em;
+  margin-bottom: 0.4rem;
+}
+
+.intro__btn {
+  margin-top: 1.81rem;
+  padding: 1rem 2rem;
+}
+
+.btn {
+  background-color: rgba(77, 91, 158, 1);
+  color: rgba(245, 247, 251, 1);
+  border-radius: 1em;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.btn:hover {
+  filter: brightness(1.1);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
